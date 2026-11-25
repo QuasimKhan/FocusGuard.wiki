@@ -6,11 +6,11 @@ Unlike cloud-based blockers, FocusGuard enforces app limits, short-form video fi
 
 ## Wiki Navigation
 
-1. **[Installation & First-Time Setup](Installation-and-Setup)** — Download options (GitHub Releases, Indus Appstore, Obtainium) and how to enable Accessibility & Restricted Settings on Android 13+.
-2. **[Core Features Guide](Core-Features-Guide)** — How to use App Blocker, 15s Mindful Pause, Shorts/Reels Killer, Study OS, and Strict Lock.
-3. **[Local DNS & Web Shield](Local-DNS-and-Web-Shield)** — How on-device VPN DNS filtering and wildcard rules block distracting websites without draining battery or sending traffic externally.
-4. **[Architecture & Permissions](Architecture-and-Permissions)** — Technical breakdown of the codebase, system permissions, and tamper-resistant lock mechanisms.
-5. **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** — Solutions for OEM battery optimizations (Xiaomi, Vivo, Oppo, Samsung), Accessibility resets, and time-change protections.
+1. **[Installation & First-Time Setup](https://github.com/quasimkhan/FocusGuard/wiki/Installation-and-Setup)** — Download options (GitHub Releases, Indus Appstore, Obtainium) and how to enable Accessibility & Restricted Settings on Android 13+.
+2. **[Core Features Guide](https://github.com/quasimkhan/FocusGuard/wiki/Core-Features-Guide)** — How to use App Blocker, 15s Mindful Pause, Shorts/Reels Killer, Study OS, and Strict Lock.
+3. **[Local DNS & Web Shield](https://github.com/quasimkhan/FocusGuard/wiki/Local-DNS-and-Web-Shield)** — How on-device VPN DNS filtering and wildcard rules block distracting websites without draining battery or sending traffic externally.
+4. **[Architecture & Permissions](https://github.com/quasimkhan/FocusGuard/wiki/Architecture-and-Permissions)** — Technical breakdown of the codebase, system permissions, and tamper-resistant lock mechanisms.
+5. **[Troubleshooting & FAQ](https://github.com/quasimkhan/FocusGuard/wiki/Troubleshooting-and-FAQ)** — Solutions for OEM battery optimizations (Xiaomi, Vivo, Oppo, Samsung), Accessibility resets, and time-change protections.
 
 ## Quick Links
 - **Source Code:** [quasimkhan/FocusGuard](https://github.com/quasimkhan/FocusGuard)
